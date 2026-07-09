@@ -5,4 +5,6 @@ export type Product = {
     category: string;
     price: number;
     brand?: string;
+    stock: number;
+    rating?: number;
 }

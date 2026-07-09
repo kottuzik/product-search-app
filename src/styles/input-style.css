@@ -1,0 +1,19 @@
+:root{
+    --border-radoius: 1.5rem;
+}
+
+.input-search{
+    background: linear-gradient(21deg, #10abff, #1beabd);
+    padding: 0.2rem;
+    border-radius: var(--border-radoius);
+    display: inline-block;
+}
+.input-search-inner{
+    font-size: 1.5em;
+    border-radius: var(--border-radoius);
+    background: #fff;
+    border: none;
+    padding: 0.5rem;
+    padding-inline-start: 1rem;
+    color: #36454F;
+}

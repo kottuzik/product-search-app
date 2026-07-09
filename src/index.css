@@ -1,3 +1,5 @@
+@import "styles/button-styles.css";
+
 :root {
   --text: #6b6375;
   --text-h: #08060d;
@@ -79,7 +81,7 @@ h1 {
   margin: 32px 0;
   @media (max-width: 1024px) {
     font-size: 36px;
-    margin: 20px 0;
+    margin: 20px 0 0;
   }
 }
 h2 {
@@ -108,4 +110,26 @@ code {
   line-height: 135%;
   padding: 4px 8px;
   background: var(--code-bg);
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+.products-list{
+  text-align: start;
+}
+.title-product{
+  font-size: 18px;
+  line-height: 135%;
+  font-weight: 600;
+  margin-top: 0.5rem;
+  color:#7393B3;
+}
+.product-item .text{
+  font-weight: 500;
+  margin-inline-end: 0.5rem;
+  color: #fff;
 }
