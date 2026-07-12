@@ -133,3 +133,9 @@ code {
   margin-inline-end: 0.5rem;
   color: #fff;
 }
+.form{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+}

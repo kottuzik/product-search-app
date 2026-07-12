@@ -32,3 +32,6 @@
 .button:active {
     transform: translateY(1px);
 }
+.button:disabled{
+    opacity: 0.3;
+}
